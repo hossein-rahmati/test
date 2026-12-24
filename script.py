@@ -1,2 +1,3 @@
 def a():
-    return "feature"
+    c="feature"
+    return c
